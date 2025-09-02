@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ghost Gaming 🎮</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #111;
+      color: #fff;
+    }
+    /* Navbar */
+    nav {
+      background: #222;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 30px;
+    }
+    nav .logo {
+      font-size: 22px;
+      font-weight: bold;
+      color: #00ffcc;
+    }
+    nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+    }
+    nav ul li {
+      margin-left: 20px;
+    }
+    nav ul li a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    nav ul li a:hover {
+      color: #00ffcc;
+    }
+    /* Hero */
+    .hero {
+      text-align: center;
+      padding: 60px 20px;
+      background: linear-gradient(135deg, #111, #333);
+    }
+    .hero h1 {
+      font-size: 40px;
+      margin-bottom: 10px;
+      color: #00ffcc;
+    }
+    .hero p {
+      font-size: 18px;
+      color: #ccc;
+    }
+    /* Buttons */
+    .buttons {
+      margin: 30px 0;
+      text-align: center;
+    }
+    .btn {
+      display: inline-block;
+      margin: 8px;
+      padding: 12px 24px;
+      background: #00ffcc;
+      color: #111;
+      font-weight: bold;
+      text-decoration: none;
+      border-radius: 6px;
+      transition: 0.3s;
+      position: relative;
+    }
+    .btn:hover {
+      background: #00cc99;
+    }
+    /* Tooltip */
+    .btn[title]::after {
+      content: attr(title);
+      position: absolute;
+      bottom: 125%; /* Show above button */
+      left: 50%;
+      transform: translateX(-50%);
+      background: #333;
+      color: #fff;
+      padding: 5px 10px;
+      font-size: 12px;
+      border-radius: 4px;
+      white-space: nowrap;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.3s ease;
+    }
+    .btn:hover::after {
+      opacity: 1;
+    }
+    /* Video Section */
+    .videos {
+      padding: 40px 20px;
+      text-align: center;
+    }
+    .videos h2 {
+      color: #00ffcc;
+      margin-bottom: 20px;
+    }
+    /* Footer */
+    footer {
+      background: #222;
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+<nav>
+  <div class="logo">Ghost Gaming 🎮</div>
+  <ul>
+    <li><a href="./index.html">Home</a></li>
+    <li><a href="./timeline.html">Timeline</a></li>
+    <li><a href="https://www.blogger.com/profile/04060009833122359275">About</a></li>
+    <li><a href="mailto:ghostgaming@gmail.com" title="Email: ghostgaming@gmail.com">Contact</a></li>
+  </ul>
+</nav>
+  <!-- Hero Section -->
+  <div class="hero">
+    <h1>Welcome to Ghost Gaming</h1>
+    <img src="icon-512.png" alt="Ghost Gaming Logo" width="180" style="margin:20px auto; display:block;">
+    <p>Your hub for GTA 5 missions, heists & gaming fun!</p>
+  </div>
+
+  <!-- Action Buttons -->
+  <div class="buttons">
+    <a href="#" class="btn">➕ Follow</a>
+    <a href="https://www.blogger.com/profile/04060009833122359275" class="btn">👤 View Profile</a>
+    <a href="https://ghostonetv.blogspot.com" class="btn">🏠 Back to Blog</a>
+    <a href="#" class="btn">🔥 Most Watched Video</a>
+    <a href="#" class="btn">⭐ Popular Posts</a>
+  </div>
+
+  <!-- Videos Section -->
+  <div class="videos" id="videos">
+    <h2>🎬 Latest Videos</h2>
+    <p>Videos will appear here soon...</p>
+  </div>
+
+  <!-- Contact Section -->
+  <div class="buttons" id="contact">
+    <h2>📞 Contact Me</h2>
+    <a href="mailto:ghostgaming@gmail.com" class="btn" title="ghostgaming@gmail.com">📧 Email</a>
+    <a href="tel:+00123456789" class="btn" title="+00123456789">📱 Phone</a>
+    <a href="https://wa.me/00123456789" target="_blank" class="btn" title="WhatsApp: +00123456789">💬 WhatsApp</a>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    © 2025 Ghost Gaming | Powered by Blogger + Custom HTML
+  </footer>
+</body>
+</html>
